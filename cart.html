@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NorthBite — Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <!-- Back arrow → menu.html -->
+      <a class="icon-btn plain" href="menu.html" aria-label="Back">←</a>
+      <div class="header-title">Your Cart</div>
+      <div style="width:40px"></div>
+    </header>
+
+    <main class="main">
+      <div class="label">PICKUP FROM</div>
+      <select class="select" aria-label="Select restaurant">
+        <option>NorthBite Downtown</option>
+        <option>NorthBite University</option>
+        <option>NorthBite Harbor</option>
+      </select>
+
+      <section class="card cart-list" style="margin-top:14px;">
+        <div class="item">
+          <div>
+            <h4>Classic Smash Burger</h4>
+            <small>Qty: 2 • €12.90 each</small>
+          </div>
+          <div class="right">€25.80</div>
+        </div>
+        <div class="item">
+          <div>
+            <h4>Sweet Potato Fries</h4>
+            <small>Qty: 1 • €4.50 each</small>
+          </div>
+          <div class="right">€4.50</div>
+        </div>
+        <div class="item">
+          <div>
+            <h4>Vanilla Milkshake</h4>
+            <small>Qty: 2 • €5.00 each</small>
+          </div>
+          <div class="right">€10.00</div>
+        </div>
+      </section>
+
+      <section class="totals">
+        <div class="line"><span>Subtotal</span><span>€40.30</span></div>
+        <div class="line"><span>Service fee</span><span>€1.50</span></div>
+        <div class="hr"></div>
+        <div class="total-strong"><span>Total</span><span>€41.80</span></div>
+      </section>
+
+      <div style="margin-top:16px; display:grid; gap:12px;">
+        <!-- Submit order → back to home page -->
+        <a class="btn btn-primary" href="index.html">Submit Order</a>
+
+        <!-- Back to menu → menu.html -->
+        <a class="btn btn-ghost" href="menu.html">Back to Menu</a>
+      </div>
+    </main>
+
+    <nav class="bottom-nav">
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a class="active" href="cart.html">Cart</a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>

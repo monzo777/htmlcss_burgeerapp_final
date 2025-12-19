@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NorthBite — Burger Details</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <!-- Back arrow → menu.html -->
+      <a class="icon-btn plain" href="menu.html" aria-label="Back">←</a>
+      <div class="header-title">Burgers</div>
+      <a class="icon-btn" href="cart.html" aria-label="Cart">🛒</a>
+    </header>
+
+    <main style="padding:0 0 90px;">
+      <section class="hero">
+        <img src="assets/img/details-hero.png" alt="Classic Smash Burger" />
+      </section>
+
+      <section class="card details">
+        <h2>Classic Smash Burger</h2>
+        <div class="price">€12.90</div>
+
+        <p class="desc">
+          A double smashed Angus beef patty perfectly seared for a crispy edge, topped with melted
+          American cheese, house pickles, shredded lettuce, and our signature secret sauce on a toasted brioche bun.
+        </p>
+
+        <!-- Nutritional Information (simple FDA-like) -->
+        <div class="nutrition" aria-label="Nutrition Facts">
+          <div class="title">Nutrition Facts</div>
+          <div class="nrow"><span>Serving size</span><strong>1 burger</strong></div>
+          <div class="nrow"><span>Calories</span><strong>850 kcal</strong></div>
+          <div class="nrow"><span>Total Fat</span><strong>45g</strong></div>
+          <div class="nrow"><span>Carbohydrates</span><strong>42g</strong></div>
+          <div class="nrow"><span>Protein</span><strong>38g</strong></div>
+        </div>
+
+        <!-- “Add to cart” button → cart.html -->
+        <div style="margin-top:16px; display:grid; gap:12px;">
+          <a class="btn btn-primary" href="cart.html">Add to Cart</a>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <div class="nav">
+        <a href="index.html">Home</a>
+        <a class="active" href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+      </div>
+    </nav>
+  </div>
+</body>
+</html>
